@@ -1,6 +1,24 @@
 {
   "events": [
     {
+      "id": "https://nnparksandrec.org/639286063150000000",
+      "name": "Let It Glow!",
+      "category": "Events",
+      "date": "10/26/2026",
+      "location": "Newport News, VA",
+      "description": "Event date: December 12, 2026 \nEvent Time: 05:00 PM - 09:00 PM\nLocation: \n550 30th Street\nNewport News, VA 23607\nDescription:\nDecember gets brighter with Let It Glow! Held outside at the Newport News Opportunity Center on Saturday, December 12, 2026, from 5:00 PM to 9:00 PM. This community celebration features a glow roller-skating rink, festive hayrides, a s'mores station, and free hot chocolate and donuts (while supplies last). Families will enjoy a night packed with children's activities, games, food trucks, and a special appearance by Santa himself.",
+      "link": "https://nnparksandrec.org"
+    },
+    {
+      "id": "https://nnparksandrec.org/639286062430000000",
+      "name": "Celebration In Lights",
+      "category": "Events",
+      "date": "10/26/2026",
+      "location": "Newport News, VA",
+      "description": "Event dates: November 26, 2026 - January 1, 2027\nEvent Time: 05:30 PM - 10:00 PM\nLocation: \n13560 Jefferson Avenue\nNewport News, VA 23603\nDescription:\nCelebrate 34 years of holiday magic with Newport News Park Celebration in Lights, Virginia’s first and premier drive-through holiday light tradition. Running nightly from November 26th to January 1st (5:30 PM–10:00 PM), this spectacular 2-mile journey through the park features over 1,000 brilliant displays, including a brand-new 30-foot illuminated Squid, a vibrant Poinsettia Arch, and an all-new Santa’s Village. Advance purchase tickets available at Newport News Visitor Center at Newport News Park.",
+      "link": "https://nnparksandrec.org"
+    },
+    {
       "id": "https://downinggross.org//639286062920000000",
       "name": "Holiday Frost",
       "category": "Events",
@@ -116,24 +134,6 @@
       "location": "Newport News, VA",
       "description": "Event date: November 18, 2026 \nEvent Time: 02:00 PM - 11:59 PM\nLocation: \nBehind City Hall\n2400 Washington Ave\nNewport News, VA 23607",
       "link": "https://www.nnva.gov/Calendar.aspx?EID=2581"
-    },
-    {
-      "id": "https://www.nnva.gov/Calendar.aspx?EID=3503/639031988040000000",
-      "name": "Yellow Collection Day",
-      "category": "Events",
-      "date": "1/5/2026",
-      "location": "Newport News, VA",
-      "description": "Event dates: November 16, 2026 - November 19, 2026\nEvent Time: 12:00 AM - 11:59 PM\nLocation: \nNewport News, VA 23607",
-      "link": "https://www.nnva.gov/Calendar.aspx?EID=3503"
-    },
-    {
-      "id": "https://www.nnva.gov/CivicAlerts.aspx?aid=2592/639275934600000000",
-      "name": "Vice Mayor Curtis D. Bethany III to Serve as the Next President-Elect of the VML Board of Directors",
-      "category": "Local News",
-      "date": "10/14/2026",
-      "location": "Newport News, VA",
-      "description": "",
-      "link": "https://www.nnva.gov/CivicAlerts.aspx?aid=2592"
     }
   ],
   "benefits": [
