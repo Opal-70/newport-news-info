@@ -1,6 +1,33 @@
 {
   "events": [
     {
+      "id": "https://www.nnva.gov/Calendar.aspx?EID=3505/639031988400000000",
+      "name": "Yellow Collection Day",
+      "category": "Events",
+      "date": "1/5/2026",
+      "location": "Newport News, VA",
+      "description": "Event dates: December 14, 2026 - December 17, 2026\nEvent Time: 12:00 AM - 11:59 PM\nLocation: \nNewport News, VA 23607",
+      "link": "https://www.nnva.gov/Calendar.aspx?EID=3505"
+    },
+    {
+      "id": "https://nnparksandrec.org/639286063150000000",
+      "name": "Let It Glow!",
+      "category": "Events",
+      "date": "10/26/2026",
+      "location": "Newport News, VA",
+      "description": "Event date: December 12, 2026 \nEvent Time: 05:00 PM - 09:00 PM\nLocation: \n550 30th Street\nNewport News, VA 23607\nDescription:\nDecember gets brighter with Let It Glow! Held outside at the Newport News Opportunity Center on Saturday, December 12, 2026, from 5:00 PM to 9:00 PM. This community celebration features a glow roller-skating rink, festive hayrides, a s'mores station, and free hot chocolate and donuts (while supplies last). Families will enjoy a night packed with children's activities, games, food trucks, and a special appearance by Santa himself.",
+      "link": "https://nnparksandrec.org"
+    },
+    {
+      "id": "https://nnparksandrec.org/639286062430000000",
+      "name": "Celebration In Lights",
+      "category": "Events",
+      "date": "10/26/2026",
+      "location": "Newport News, VA",
+      "description": "Event dates: November 26, 2026 - January 1, 2027\nEvent Time: 05:30 PM - 10:00 PM\nLocation: \n13560 Jefferson Avenue\nNewport News, VA 23603\nDescription:\nCelebrate 34 years of holiday magic with Newport News Park Celebration in Lights, Virginia’s first and premier drive-through holiday light tradition. Running nightly from November 26th to January 1st (5:30 PM–10:00 PM), this spectacular 2-mile journey through the park features over 1,000 brilliant displays, including a brand-new 30-foot illuminated Squid, a vibrant Poinsettia Arch, and an all-new Santa’s Village. Advance purchase tickets available at Newport News Visitor Center at Newport News Park.",
+      "link": "https://nnparksandrec.org"
+    },
+    {
       "id": "https://downinggross.org//639286062920000000",
       "name": "Holiday Frost",
       "category": "Events",
@@ -107,33 +134,6 @@
       "location": "Newport News, VA",
       "description": "Applying for a FY 2028 Community Support Agency Grant? Join the Department of Budget and Evaluation for a step-by-step walkthrough of the new application.",
       "link": "https://www.nnva.gov/CivicAlerts.aspx?aid=2602"
-    },
-    {
-      "id": "https://www.nnva.gov/CivicAlerts.aspx?aid=2604/639317601020000000",
-      "name": "DMV services closed at City Hall location",
-      "category": "Local News",
-      "date": "12/2/2026",
-      "location": "Newport News, VA",
-      "description": "",
-      "link": "https://www.nnva.gov/CivicAlerts.aspx?aid=2604"
-    },
-    {
-      "id": "https://www.nnva.gov/Calendar.aspx?EID=3717/639249869560000000",
-      "name": "Stormwater Education Series- Flood Insurance Promotion",
-      "category": "Events",
-      "date": "9/14/2026",
-      "location": "Newport News, VA",
-      "description": "Event date: December 14, 2026 \nEvent Time: 01:30 PM - 03:30 PM\nLocation: \n2510 Wickham Ave.\nNewport News, VA 23607\nDescription:\nThe City of Newport News invites community members to a FREE engagement session focused on protecting your home and property from flood damage. This interactive seminar will provide valuable information for homeowners, renters, and business owners.What This Session Covers:Increase awareness of local flood conditionsExplanation of easements and the City’s stormwater management systemDebunking common stormwater myths and misconceptionsUnderstanding flood insurance options and requirementsResidential Runoff 101Insight from local experts",
-      "link": "https://www.nnva.gov/Calendar.aspx?EID=3717"
-    },
-    {
-      "id": "https://www.nnva.gov/Calendar.aspx?EID=2530/638477492570000000",
-      "name": "Planning Commission Meeting",
-      "category": "Events",
-      "date": "4/3/2024",
-      "location": "Newport News, VA",
-      "description": "Event date: December 2, 2026 \nEvent Time: 02:00 PM - 11:59 PM\nLocation: \nBehind City Hall\n2400 Washington Ave\nNewport News, VA 23607",
-      "link": "https://www.nnva.gov/Calendar.aspx?EID=2530"
     }
   ],
   "benefits": [
