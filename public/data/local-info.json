@@ -1,6 +1,24 @@
 {
   "events": [
     {
+      "id": "https://www.nnva.gov/CivicAlerts.aspx?aid=2601/639317069400000000",
+      "name": "Payments are due December 7th",
+      "category": "Local News",
+      "date": "12/1/2026",
+      "location": "Newport News, VA",
+      "description": "",
+      "link": "https://www.nnva.gov/CivicAlerts.aspx?aid=2601"
+    },
+    {
+      "id": "https://www.nnva.gov/CivicAlerts.aspx?aid=2602/639317254930000000",
+      "name": "FY 2028 Community Support Agency Grant Application Training Sessions",
+      "category": "Local News",
+      "date": "12/1/2026",
+      "location": "Newport News, VA",
+      "description": "Applying for a FY 2028 Community Support Agency Grant? Join the Department of Budget and Evaluation for a step-by-step walkthrough of the new application.",
+      "link": "https://www.nnva.gov/CivicAlerts.aspx?aid=2602"
+    },
+    {
       "id": "https://www.nnva.gov/Calendar.aspx?EID=2582/638477493620000000",
       "name": "Planning Commission Meeting",
       "category": "Events",
@@ -116,24 +134,6 @@
       "location": "Newport News, VA",
       "description": "Event date: December 5, 2026 \nEvent Time: 06:00 PM - 09:15 PM\nLocation: \n735 Town Center Drive\nNewport News, VA 23606\nDescription:\nThe festive season kicks off at City Center at Oyster Point with Annual Tree Lighting Ceremony & Holiday Drone Show on Saturday, December 5, 2026, from 6:00 PM to 9:15 PM (Tree Lighting at 6:30 PM). This evening is packed with strolling entertainment, holiday vendors, children's activities, games, food trucks, and the premiere of the 2026 light show featuring Timber the Talking Tree. The night reaches its peak at 9:00 PM when 500 drones light up the sky.",
       "link": "https://nnparksandrec.org"
-    },
-    {
-      "id": "https://www.nnva.gov/CivicAlerts.aspx?aid=2598/639316162200000000",
-      "name": "Winter National Empty the Shelters® Adoption Event",
-      "category": "Local News",
-      "date": "11/30/2026",
-      "location": "Newport News, VA",
-      "description": "This winter, help us turn shelter stays into forever homes! Thanks to the generosity of BISSELL Pet Foundation, adoption fees for dogs and cats will be reduced during the Winter National Empty the Shelters Adoption Event from December 1-11, 2026.",
-      "link": "https://www.nnva.gov/CivicAlerts.aspx?aid=2598"
-    },
-    {
-      "id": "https://www.nnva.gov/Calendar.aspx?EID=3518/639045113200000000",
-      "name": "Finance and Governance Committee Meeting",
-      "category": "Events",
-      "date": "1/20/2026",
-      "location": "Newport News, VA",
-      "description": "Event date: December 15, 2026 \nEvent Time: 04:30 PM - 06:00 PM\nLocation: \nCity Hall - 10th Floor\n2400 Washington Ave\nNewport News, VA 23607",
-      "link": "https://www.nnva.gov/Calendar.aspx?EID=3518"
     }
   ],
   "benefits": [
