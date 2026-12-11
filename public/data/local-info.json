@@ -1,6 +1,42 @@
 {
   "events": [
     {
+      "id": "https://www.nnva.gov/Calendar.aspx?EID=2397/638205309060000000",
+      "name": "Christmas Eve",
+      "category": "Events",
+      "date": "5/24/2023",
+      "location": "Newport News, VA",
+      "description": "Event date: December 24, 2026 \nEvent Time: 08:00 AM - 05:00 PM\nLocation: \nNewport News, VA 23607\nDescription:\nCity offices and libraries closed.",
+      "link": "https://www.nnva.gov/Calendar.aspx?EID=2397"
+    },
+    {
+      "id": "https://www.nnva.gov/Calendar.aspx?EID=3631/639138235120000000",
+      "name": "Retirement Board Meeting",
+      "category": "Events",
+      "date": "5/8/2026",
+      "location": "Newport News, VA",
+      "description": "Event date: December 17, 2026 \nEvent Time: 09:00 AM - 11:00 AM\nLocation: \n11820 Fountain Way\nSuite 301\nNewport News, VA 23606",
+      "link": "https://www.nnva.gov/Calendar.aspx?EID=3631"
+    },
+    {
+      "id": "https://www.nnva.gov/Calendar.aspx?EID=3736/639271425270000000",
+      "name": "Board of Zoning Appeals",
+      "category": "Events",
+      "date": "10/9/2026",
+      "location": "Newport News, VA",
+      "description": "Event date: December 15, 2026 \nEvent Time: 05:00 PM - 07:00 PM\nLocation: \nBehind City Hall\n2400 Washington Ave\nNewport News, VA 23607",
+      "link": "https://www.nnva.gov/Calendar.aspx?EID=3736"
+    },
+    {
+      "id": "https://www.nnva.gov/Calendar.aspx?EID=3477/639031981940000000",
+      "name": "Red Collection Day",
+      "category": "Events",
+      "date": "1/5/2026",
+      "location": "Newport News, VA",
+      "description": "Event dates: December 7, 2026 - December 10, 2026\nEvent Time: 12:00 AM - 11:59 PM\nLocation: \nNewport News, VA 23607",
+      "link": "https://www.nnva.gov/Calendar.aspx?EID=3477"
+    },
+    {
       "id": "https://www.nnva.gov/Calendar.aspx?EID=3754/639324252800000000",
       "name": "Soundscapes Holiday Mini-Concert ",
       "category": "Events",
@@ -98,42 +134,6 @@
       "location": "Newport News, VA",
       "description": "Event dates: December 14, 2026 - December 17, 2026\nEvent Time: 12:00 AM - 11:59 PM\nLocation: \nNewport News, VA 23607",
       "link": "https://www.nnva.gov/Calendar.aspx?EID=3505"
-    },
-    {
-      "id": "https://nnparksandrec.org/639286063150000000",
-      "name": "Let It Glow!",
-      "category": "Events",
-      "date": "10/26/2026",
-      "location": "Newport News, VA",
-      "description": "Event date: December 12, 2026 \nEvent Time: 05:00 PM - 09:00 PM\nLocation: \n550 30th Street\nNewport News, VA 23607\nDescription:\nDecember gets brighter with Let It Glow! Held outside at the Newport News Opportunity Center on Saturday, December 12, 2026, from 5:00 PM to 9:00 PM. This community celebration features a glow roller-skating rink, festive hayrides, a s'mores station, and free hot chocolate and donuts (while supplies last). Families will enjoy a night packed with children's activities, games, food trucks, and a special appearance by Santa himself.",
-      "link": "https://nnparksandrec.org"
-    },
-    {
-      "id": "https://nnparksandrec.org/639286062430000000",
-      "name": "Celebration In Lights",
-      "category": "Events",
-      "date": "10/26/2026",
-      "location": "Newport News, VA",
-      "description": "Event dates: November 26, 2026 - January 1, 2027\nEvent Time: 05:30 PM - 10:00 PM\nLocation: \n13560 Jefferson Avenue\nNewport News, VA 23603\nDescription:\nCelebrate 34 years of holiday magic with Newport News Park Celebration in Lights, Virginia’s first and premier drive-through holiday light tradition. Running nightly from November 26th to January 1st (5:30 PM–10:00 PM), this spectacular 2-mile journey through the park features over 1,000 brilliant displays, including a brand-new 30-foot illuminated Squid, a vibrant Poinsettia Arch, and an all-new Santa’s Village. Advance purchase tickets available at Newport News Visitor Center at Newport News Park.",
-      "link": "https://nnparksandrec.org"
-    },
-    {
-      "id": "https://downinggross.org//639286062920000000",
-      "name": "Holiday Frost",
-      "category": "Events",
-      "date": "10/26/2026",
-      "location": "Newport News, VA",
-      "description": "Event date: December 11, 2026 \nEvent Time: 05:00 PM - 08:00 PM\nLocation: \n2410 Wickham Avenue\nNewport News, VA 23607\nDescription:\nStep into the pages of a beloved winter classic with the Polar Express Experience at Holiday Frost on Friday, December 11, 2026, from 5:00 PM to 8:00 PM. This heartwarming community tradition at Downing-Gross Cultural Arts Center invites families to throw on their favorite cozy pajamas, grab their golden tickets, and embark on an unforgettable winter adventure filled with music, festive characters, crafts, steaming hot chocolate, and magical moments with Santa Claus.",
-      "link": "https://downinggross.org/"
-    },
-    {
-      "id": "https://www.nnva.gov/Calendar.aspx?EID=2243/639318157460000000",
-      "name": "City Council Regular Meeting",
-      "category": "Events",
-      "date": "12/2/2026",
-      "location": "Newport News, VA",
-      "description": "Event date: December 8, 2026 \nEvent Time: 07:00 PM - 10:00 PM\nLocation: \n15198 Warwick Blvd.\nNewport News, VA 23607",
-      "link": "https://www.nnva.gov/Calendar.aspx?EID=2243"
     }
   ],
   "benefits": [
