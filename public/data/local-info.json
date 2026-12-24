@@ -1,6 +1,24 @@
 {
   "events": [
     {
+      "id": "https://www.nnva.gov/CivicAlerts.aspx?aid=2603/639317313970000000",
+      "name": "Waterworks Online Payments Offline",
+      "category": "Local News",
+      "date": "12/1/2026",
+      "location": "Newport News, VA",
+      "description": "??Some Waterworks systems, including online payments, will be offline for scheduled maintenance on Saturday, December 26th, 2026, from 7:00AM-9:00AM. ?? We apologize for any inconvenience and appreciate your patience.",
+      "link": "https://www.nnva.gov/CivicAlerts.aspx?aid=2603"
+    },
+    {
+      "id": "https://www.nnva.gov/CivicAlerts.aspx?aid=2607/639336263830000000",
+      "name": "City of Newport News Alerts Residents to Potential Phone Scam",
+      "category": "Local News",
+      "date": "12/23/2026",
+      "location": "Newport News, VA",
+      "description": "",
+      "link": "https://www.nnva.gov/CivicAlerts.aspx?aid=2607"
+    },
+    {
       "id": "https://www.nnva.gov/Calendar.aspx?EID=2307/638205299280000000",
       "name": "New Year's Day",
       "category": "Events",
@@ -116,24 +134,6 @@
       "location": "Newport News, VA",
       "description": "Event date: December 17, 2026 \nEvent Time: 09:00 AM - 11:00 AM\nLocation: \n11820 Fountain Way\nSuite 301\nNewport News, VA 23606",
       "link": "https://www.nnva.gov/Calendar.aspx?EID=3631"
-    },
-    {
-      "id": "https://www.nnva.gov/Calendar.aspx?EID=3736/639271425270000000",
-      "name": "Board of Zoning Appeals",
-      "category": "Events",
-      "date": "10/9/2026",
-      "location": "Newport News, VA",
-      "description": "Event date: December 15, 2026 \nEvent Time: 05:00 PM - 07:00 PM\nLocation: \nBehind City Hall\n2400 Washington Ave\nNewport News, VA 23607",
-      "link": "https://www.nnva.gov/Calendar.aspx?EID=3736"
-    },
-    {
-      "id": "https://www.nnva.gov/Calendar.aspx?EID=3477/639031981940000000",
-      "name": "Red Collection Day",
-      "category": "Events",
-      "date": "1/5/2026",
-      "location": "Newport News, VA",
-      "description": "Event dates: December 7, 2026 - December 10, 2026\nEvent Time: 12:00 AM - 11:59 PM\nLocation: \nNewport News, VA 23607",
-      "link": "https://www.nnva.gov/Calendar.aspx?EID=3477"
     }
   ],
   "benefits": [
